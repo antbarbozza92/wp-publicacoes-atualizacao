@@ -1,0 +1,24 @@
+# Dependências Node / JS locais
+node_modules/
+
+# Controle de versão antigo (SVN)
+.svn/
+**/.svn/
+
+# Pacotes, backups e arquivos temporários
+*.zip
+*.tar.gz
+*.rar
+*.bak
+*.tmp
+*.log
+
+# Sistema Operacional e IDEs
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
